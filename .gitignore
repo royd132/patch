@@ -1,0 +1,26 @@
+.idea/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Local experiment/cache artifacts
+*.pt
+*.pth
+*.ckpt
+*.log
+runs/
+checkpoints/
+
+# Downloaded external resources
+主模型-优化算法+MKAN+改进的patchtst模型/模型/public_pv_datasets/
+主模型-优化算法+MKAN+改进的patchtst模型/模型/official_baselines/
+参考资料/
+消融实验/
+
+# Local/private data copies
+**/data/
+
+# Historical gated-GTR trial outputs, not part of the final model
+主模型-优化算法+MKAN+改进的patchtst模型/模型/pv_gated_gtr_results.csv
+主模型-优化算法+MKAN+改进的patchtst模型/模型/pv_gated_gtr_results_summary.csv
